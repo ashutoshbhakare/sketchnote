@@ -1,0 +1,6 @@
+{
+  "name": "DevOps SketchFlow",
+  "description": "High-end visual sketchnote training platform and hosting repository for cloud system architecture structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
